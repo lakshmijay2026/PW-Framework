@@ -9,6 +9,7 @@ class Login{
     loginBtn:Locator
     userDD:Locator
     logoutBtn:Locator
+    newlocatorfromjunior2:Locator
     constructor(page:Page){
         this.page=page
         this.username=page.locator("//input[@name='username']")
@@ -16,4 +17,6 @@ class Login{
         this.loginBtn=page.locator("//button[text()=' Login ']")
         this.userDD=page.locator(".oxd-userdropdown-name")
         this.logoutBtn=page.locator("//a[text()='Logout']")
+        this.newlocatorfromjunior2=page.locator("newlocatorfromjunior2")
     }
+}

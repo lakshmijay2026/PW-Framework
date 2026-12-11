@@ -2,7 +2,6 @@ import {test,expect} from "@playwright/test"
 import data from '../../testdata/employeeData.json'
 import Login from "../../pages/login"
 import PIM from "../../pages/pim"
-import Login from "../../pages/login"
 import dotenv from "dotenv"
 
 
