@@ -25,4 +25,17 @@ class Login{
         this.newlocatorfromjunior2=page.locator("new locator by junior 2 after resolving conflict")
 
     }
+        async loginMethod(url:string,username:string,password:string){
+        await this.page.goto(url)
+        await this.username.fill(username)
+        await this.password.fill(password)
+        await this.loginBtn.click()
+        console.log(url);
+        
+        await this.page.waitForURL("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
+        //await this.page.waitForLoadState('load')
+        await expect(this.page).toHaveURL("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
+        console.log("exited from login method")
+
+    }
 }
