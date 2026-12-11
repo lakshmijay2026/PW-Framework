@@ -1,5 +1,5 @@
 import { Page,Locator, expect } from "@playwright/test";
-import { log } from "node:console";
+
 //import dotenv from "dotenv"
 //dotenv.config({override:true})
 class Login{
@@ -27,7 +27,7 @@ class Login{
         await this.page.waitForURL("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
         //await this.page.waitForLoadState('load')
         await expect(this.page).toHaveURL("https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index")
-        log("exited from login method")
+        console.log("exited from login method")
 
     }
     async logoutMethod(){
